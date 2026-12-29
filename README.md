@@ -36,6 +36,15 @@
 ## 檔案說明
 
 - `index.html`：數位路書的完整網頁，包含 HTML 與 CSS，無需建置工具，直接以瀏覽器開啟即可；目前透過 GitHub Pages 發布。
+- `images/`：三張南橫旅遊攻略圖（九宮格、時間軸與手繪地圖版），供 README 與網頁顯示。
+
+## 旅遊攻略圖
+
+![2026 初三南橫熱血之旅九宮格攻略圖](images/2026-southern-cross-collage.jpg)
+
+![2026 南橫之旅時間軸攻略圖](images/2026-southern-cross-timeline.jpg)
+
+![2026 南橫之旅手繪地圖攻略](images/2026-southern-cross-handdrawn-map.jpg)
 
 ## 使用方式
 
