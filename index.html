@@ -6,10 +6,10 @@
     <title>2026 南橫之旅 - 數位路書</title>
     <style>
         :root {
-            --primary-color: #27ae60;
-            --secondary-color: #e67e22;
+            --primary-color: #1b7a43;
+            --secondary-color: #a34e00;
             --danger-color: #c0392b;
-            --info-color: #2980b9;
+            --info-color: #1f6694;
             --bg-color: #f4f7f6;
             --card-bg: #ffffff;
         }
@@ -20,7 +20,7 @@
         }
         header {
             text-align: center; padding: 25px;
-            background: linear-gradient(135deg, #27ae60, #1e8449);
+            background: linear-gradient(135deg, #1b7a43, #145a32);
             color: white; border-radius: 15px; margin-bottom: 20px;
             box-shadow: 0 4px 12px rgba(0,0,0,0.1);
         }
@@ -42,13 +42,19 @@
         .time { font-weight: bold; color: var(--secondary-color); width: 75px; vertical-align: top; padding: 15px 0; }
         .content { padding: 15px 0 15px 10px; border-bottom: 1px solid #eee; }
         .food-options { background: #f9f9f9; padding: 10px; border-radius: 8px; margin-top: 8px; font-size: 0.9em; line-height: 1.6; }
-        .food-tag { color: #d35400; font-weight: bold; margin-right: 5px; }
-        .map-link { color: var(--info-color); text-decoration: none; font-weight: bold; font-size: 0.85em; display: inline-block; margin-top: 5px; }
+        .food-tag { color: #a34e00; font-weight: bold; margin-right: 5px; }
+        .map-link { color: var(--info-color); text-decoration: none; font-weight: bold; font-size: 0.85em; display: inline-block; margin-top: 5px; padding: 8px 4px; }
         .budget-table td { padding: 8px 0; border-bottom: 1px dashed #ddd; }
         .trip-image { width: 100%; border-radius: 12px; margin-top: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
         .trip-figure { margin: 0 0 20px; }
         .trip-figure figcaption { color: #555; font-size: 0.9em; line-height: 1.6; text-align: center; margin-top: 8px; }
-        footer { text-align: center; color: #888; font-size: 0.8em; margin-top: 40px; padding-bottom: 20px; }
+        footer { text-align: center; color: #595959; font-size: 0.8em; margin-top: 40px; padding-bottom: 20px; }
+        @media (max-width: 600px) {
+            body { padding: 12px; }
+            .section { padding: 16px; }
+            .btn-group { grid-template-columns: 1fr; }
+            .time { width: auto; min-width: 58px; padding-right: 8px; }
+        }
     </style>
 </head>
 <body>
@@ -66,8 +72,8 @@
 <div class="section">
     <h2>即時路況與天氣</h2>
     <div class="btn-group">
-        <a href="https://168.thb.gov.tw/spots/south" target="_blank" rel="noopener" class="btn">🛣️ 路況查詢（南區風景路段，含南迴公路）</a>
-        <a href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=6403700" target="_blank" class="btn">🌤️ 山區天氣（桃源區）</a>
+        <a href="https://168.thb.gov.tw/spots/south" target="_blank" rel="noopener noreferrer" class="btn">🛣️ 路況查詢（南區風景路段，含南迴公路）</a>
+        <a href="https://www.cwa.gov.tw/V8/C/W/Town/Town.html?TID=6403700" target="_blank" rel="noopener noreferrer" class="btn">🌤️ 山區天氣（桃源區）</a>
     </div>
 </div>
 
@@ -78,7 +84,7 @@
             <td class="time">06:30</td>
             <td class="content">
                 <strong>特力屋左營店 出發</strong><br>
-                <a href="https://www.google.com/maps/search/?api=1&query=特力屋+高雄左營店" target="_blank" class="map-link">📍 地圖導航</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=特力屋+高雄左營店" target="_blank" rel="noopener noreferrer" class="map-link" aria-label="在 Google Maps 開啟特力屋左營店地圖導航（另開新分頁）">📍 特力屋左營店地圖導航</a>
             </td>
         </tr>
         <tr>
@@ -88,14 +94,14 @@
                 <div class="food-options">
                     <span class="food-tag">推薦：</span>1.徐財記芋粿 / 2.甲仙碗粿 / 3.芋圓熱湯
                 </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=甲仙區" target="_blank" class="map-link">📍 地圖導航</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=甲仙區" target="_blank" rel="noopener noreferrer" class="map-link" aria-label="在 Google Maps 開啟甲仙區地圖導航（另開新分頁）">📍 甲仙區地圖導航</a>
             </td>
         </tr>
         <tr>
             <td class="time">09:15</td>
             <td class="content">
                 <strong style="color:var(--danger-color);">梅蘭加油站 (最後補給)</strong><br>
-                <a href="https://www.google.com/maps/search/?api=1&query=中油梅蘭站" target="_blank" class="map-link">📍 地圖導航</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=中油梅蘭站" target="_blank" rel="noopener noreferrer" class="map-link" aria-label="在 Google Maps 開啟梅蘭加油站地圖導航（另開新分頁）">📍 梅蘭加油站地圖導航</a>
             </td>
         </tr>
         <tr>
@@ -103,7 +109,7 @@
             <td class="content">
                 <strong>中之關步道 (森林浴)</strong><br>
                 享受 1 小時芬多精。<br>
-                <a href="https://www.google.com/maps/search/?api=1&query=中之關步道" target="_blank" class="map-link">📍 地圖導航</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=中之關步道" target="_blank" rel="noopener noreferrer" class="map-link" aria-label="在 Google Maps 開啟中之關步道地圖導航（另開新分頁）">📍 中之關步道地圖導航</a>
             </td>
         </tr>
         <tr>
@@ -111,7 +117,7 @@
             <td class="content">
                 <strong>埡口 (大關山隧道)</strong><br>
                 海拔 2722m 觀雲海。<br>
-                <a href="https://www.google.com/maps/search/?api=1&query=南橫埡口" target="_blank" class="map-link">📍 地圖導航</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=南橫埡口" target="_blank" rel="noopener noreferrer" class="map-link" aria-label="在 Google Maps 開啟埡口地圖導航（另開新分頁）">📍 埡口地圖導航</a>
             </td>
         </tr>
         <tr>
@@ -121,7 +127,7 @@
                 <div class="food-options">
                     <span class="food-tag">推薦：</span>1.布農石板烤肉 / 2.馬告雞湯麵 / 3.原民小米粽
                 </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=梅山遊客中心" target="_blank" class="map-link">📍 地圖導航</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=梅山遊客中心" target="_blank" rel="noopener noreferrer" class="map-link" aria-label="在 Google Maps 開啟梅山遊客中心地圖導航（另開新分頁）">📍 梅山遊客中心地圖導航</a>
             </td>
         </tr>
         <tr>
@@ -131,7 +137,7 @@
                 <div class="food-options">
                     <span class="food-tag">推薦：</span>1.香蕉蛋糕 / 2.旗山紅糟肉 / 3.常美冰店
                 </div>
-                <a href="https://www.google.com/maps/search/?api=1&query=旗山老街" target="_blank" class="map-link">📍 地圖導航</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=旗山老街" target="_blank" rel="noopener noreferrer" class="map-link" aria-label="在 Google Maps 開啟旗山老街地圖導航（另開新分頁）">📍 旗山老街地圖導航</a>
             </td>
         </tr>
         <tr>
@@ -165,7 +171,7 @@
     <h2>🖼️ 旅遊攻略圖</h2>
     <figure class="trip-figure">
         <img src="images/2026-southern-cross-collage.jpg" alt="2026 年初三南橫熱血之旅九宮格：06:00 出發、07:10 甲仙、08:15 山路、09:00 梅山口、10:15 中之關步道、11:30 埡口、13:30 午餐、15:00 旗山老街、17:00 返抵終點，畫面為騎綠色機車沿途的景色與餐點。" class="trip-image" loading="lazy">
-        <figcaption>圖一：2026 年初三南橫熱血之旅九宮格，依序呈現出發、甲仙、山路、梅山口、中之關步道、埡口、午餐、旗山老街與返抵終點。</figcaption>
+        <figcaption>圖一：2026 年初三南橫熱血之旅九宮格，依序呈現出發、甲仙、山路、梅山口、中之關步道、埡口、午餐、旗山老街與返抵終點。註：此圖為示意時間（06:00–17:00），實際行程與最後補給點請以上方行程表（06:30–18:00、梅蘭加油站）及圖二為準。</figcaption>
     </figure>
     <figure class="trip-figure">
         <img src="images/2026-southern-cross-timeline.jpg" alt="2026 南橫之旅時間軸：06:30 特力屋左營店出發，07:50 甲仙區早餐補給，09:15 梅蘭加油站務必加滿油，10:30 中之關步道森林浴，12:00 埡口海拔 2722 公尺觀雲海，13:30 梅山部落午餐，16:00 旗山老街下午茶，18:00 回到特力屋左營店。" class="trip-image" loading="lazy">
